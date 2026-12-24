@@ -6,6 +6,8 @@ Instruções, modelos e pedidos prontos para usar IA nas tarefas de escritório 
 
 ## Comece em 10 minutos
 
+Leia aqui mesmo ou [baixe o ZIP](https://github.com/dougob-spec/ia-no-trabalho/releases/latest/download/ia-no-trabalho.zip) com todos os arquivos.
+
 1. **Confira o que pode usar.** Pergunte à empresa quais ferramentas de IA são autorizadas e leia [que dados usar](guia/2-que-dados-usar.md).
 2. **Escolha uma tarefa pequena** que você faz toda semana, como responder a um e-mail recorrente ou montar uma ata.
 3. **Copie o pedido** correspondente na tabela abaixo e preencha os campos entre colchetes.
