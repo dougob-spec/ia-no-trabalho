@@ -1,0 +1,12 @@
+# Material de trabalho não vai para o repositório
+dados-reais/
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.pdf
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
